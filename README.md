@@ -1,50 +1,37 @@
-# Welcome to your Expo app 👋
+# 💪 RPGFIT – Transforme sua Rotina em Aventuras Fitness! 🌟
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+![banner](https://github.com/user-attachments/assets/f7ef6beb-01cc-4cc1-86da-8ffa6fb44b1a)
 
-## Get started
+**RPGFIT** é um aplicativo de academia em grupo que combina **gamificação** com **desafios fitness** diários e semanais. Ele transforma seus treinos em missões, incentiva a constância com rankings e cria uma experiência social divertida para você e seus amigos!
 
-1. Install dependencies
+> 🧠 **Missão**: Ajudar pessoas a se manterem ativas através de desafios e recompensas, como em um verdadeiro RPG!
 
+---
+
+## 🏋️ Funcionalidades
+
+- 🎯 **Desafios Diários e Semanais:** Complete missões fitness para ganhar pontos de experiência (XP).
+- 🤝 **Grupos e Equipes:** Treine com seus amigos, compartilhe resultados e evoluam juntos.
+- 🧾 **Histórico de Progresso:** Veja sua evolução por desafio, grupo ou período.
+- 🏆 **Rankings em Tempo Real:** Suba de nível e acompanhe o ranking da sua equipe!
+- 🔔 **Notificações Inteligentes:** Alertas para novos desafios, progresso dos amigos e lembretes de treino.
+- 🧩 **Sistema de Recompensas:** Troque XP por conquistas e desbloqueie avatares ou conquistas virtuais.
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+- **React Native** com **Expo**
+- **JavaScript / TypeScript**
+- **Componentização Moderna**
+- **StyleSheet API (nativa do React Native)**
+
+---
+
+## 🚀 Como Começar
+
+Siga os passos abaixo para rodar o projeto localmente:
+
+1. **Clone o repositório:**
    ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+   git clone https://github.com/seu-usuario/rpgfit.git
